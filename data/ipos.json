@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T20:02:03Z",
+ "generatedAt": "2026-12-18T02:42:44Z",
  "sources": {
   "nse": {
    "ok": true,
@@ -4854,13 +4854,13 @@
    "issueType": "Book Building",
    "issueStartDate": "2026-12-11",
    "issueEndDate": "2026-12-15",
-   "listingDate": null,
+   "listingDate": "2026-12-18",
    "priceBand": {
     "min": 120.0,
     "max": 127.0,
     "currency": "INR"
    },
-   "issuePrice": null,
+   "issuePrice": 127.0,
    "faceValue": 10.0,
    "lotSize": 118,
    "issueSize": {
@@ -4895,18 +4895,38 @@
       "htmSym": "atomberg",
       "ipoEndDate": "15-DEC-2026",
       "ipoStartDate": "11-DEC-2026",
-      "issuePrice": "-",
+      "issuePrice": "   127",
       "issueType": "Offer for Sale + Fresh Issue",
       "linkRemovalDate": "15-DEC-2026",
-      "listingDate": "-",
+      "listingDate": "18-DEC-2026",
       "priceRange": "Rs.120 to Rs.127",
       "securityType": "Equity",
       "symbol": "ATOMBERG",
       "symbolOld": null
      },
      "detail": {
-      "companyName": "ATOMBERG",
-      "metaInfo": {},
+      "companyName": "Atomberg Technologies Limited",
+      "metaInfo": {
+       "symbol": "ATOMBERG",
+       "companyName": "Atomberg Technologies Limited",
+       "activeSeries": [
+        "EQ"
+       ],
+       "debtSeries": [],
+       "isFNOSec": false,
+       "isCASec": false,
+       "isSLBSec": false,
+       "isDebtSec": false,
+       "isSuspended": false,
+       "tempSuspendedSeries": [],
+       "isETFSec": false,
+       "isDelisted": false,
+       "isin": "INE0PF101013",
+       "listingDate": "2026-12-18",
+       "isMunicipalBond": false,
+       "isHybridSymbol": false,
+       "segment": "EQUITY"
+      },
       "bidDetails": [
        {
         "category": "Qualified Institutional Buyers(QIBs)",
@@ -5396,13 +5416,13 @@
    "issueType": "Book Building",
    "issueStartDate": "2026-12-11",
    "issueEndDate": "2026-12-15",
-   "listingDate": null,
+   "listingDate": "2026-12-18",
    "priceBand": {
     "min": 12.0,
     "max": 13.0,
     "currency": "INR"
    },
-   "issuePrice": null,
+   "issuePrice": 13.0,
    "faceValue": 1.0,
    "lotSize": 1153,
    "issueSize": {
@@ -5442,18 +5462,38 @@
       "htmSym": "prismoyo",
       "ipoEndDate": "15-DEC-2026",
       "ipoStartDate": "11-DEC-2026",
-      "issuePrice": "-",
+      "issuePrice": "    13",
       "issueType": "Fresh Issue",
       "linkRemovalDate": "15-DEC-2026",
-      "listingDate": "-",
+      "listingDate": "18-DEC-2026",
       "priceRange": "Rs 12 to Rs.13",
       "securityType": "Equity",
       "symbol": "PRISMOYO",
       "symbolOld": null
      },
      "detail": {
-      "companyName": "PRISMOYO",
-      "metaInfo": {},
+      "companyName": "Oravel Stays Limited",
+      "metaInfo": {
+       "symbol": "PRISMOYO",
+       "companyName": "Oravel Stays Limited",
+       "activeSeries": [
+        "EQ"
+       ],
+       "debtSeries": [],
+       "isFNOSec": false,
+       "isCASec": false,
+       "isSLBSec": false,
+       "isDebtSec": false,
+       "isSuspended": false,
+       "tempSuspendedSeries": [],
+       "isETFSec": false,
+       "isDelisted": false,
+       "isin": "INE561T01021",
+       "listingDate": "2026-12-18",
+       "isMunicipalBond": false,
+       "isHybridSymbol": false,
+       "segment": "EQUITY"
+      },
       "bidDetails": [
        {
         "category": "Qualified Institutional Buyers(QIBs)",
@@ -15636,7 +15676,7 @@
        "companyName": "Airpro Technology India Limited",
        "industry": "Computers Hardware & Equipments",
        "activeSeries": [
-        "ST"
+        "SM"
        ],
        "debtSeries": [],
        "isFNOSec": false,
